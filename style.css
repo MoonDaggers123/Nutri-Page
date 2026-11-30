@@ -1,0 +1,107 @@
+/* Reset básico para evitar diferenças entre navegadores */
+* { /* O asterisco (*) seleciona TODOS os elementos da página */
+  box-sizing: border-box; /* Faz padding e borda caberem dentro da largura definida */
+  margin: 0; /* Remove margens externas padrão dos elementos */
+  padding: 0; /* Remove espaçamentos internos padrão dos elementos */
+}
+
+/* Variáveis de cores para facilitar mudanças futuras */
+:root { /* Guarda valores reutilizáveis na raiz do documento */
+  --verde-principal: #2e7d32; /* Cor principal (verde folha) */
+  --verde-claro: #e8f5e9; /* Cor suave para fundos de destaque */
+  --fundo-pagina: #f8faf9; /* Cor de fundo geral bem clara */
+  --texto-escuro: #1f2937; /* Cor do texto (cinza quase preto, mais confortável que preto puro) */
+}
+
+body { /* Estiliza o corpo inteiro da página */
+    background-image: url("Image/images.jpg");
+    background-size:cover;
+    
+    background-repeat: no-repeat;
+    
+  font-family: system-ui, -apple-system, sans-serif; /* Usa a fonte nativa limpa do sistema */
+  background-color: var(--fundo-pagina); /* Aplica a cor de fundo definida na variável */
+  color: var(--texto-escuro); /* Define a cor padrão das letras */
+  line-height: 1.6; /* Aumenta o espaço entre linhas para facilitar a leitura */
+}
+
+.topo { /* Estiliza o cabeçalho com class="topo" */
+  background-color: var(--verde-principal); /* Fundo verde */
+  color: #ffffff; /* Texto branco */
+  text-align: center; /* Centraliza os textos horizontalmente */
+  padding: 48px 20px; /* 48px de espaço interno em cima/baixo e 20px nas laterais */
+}
+
+.topo h1 { /* Estiliza apenas o <h1> que está dentro de .topo */
+  font-size: 2.2rem; /* Tamanho grande para o título principal */
+  margin-bottom: 8px; /* Espaço abaixo do título para afastá-lo do parágrafo */
+}
+
+.container { /* Limita a largura do conteúdo para não ficar esticado em telas grandes */
+  max-width: 960px; /* Largura máxima de 960 pixels */
+  margin: 0 auto; /* 0 em cima/baixo e "auto" nas laterais para centralizar o bloco */
+  padding: 32px 20px; /* Espaço interno ao redor do conteúdo */
+}
+
+.introducao { /* Estiliza a seção de introdução */
+  margin-bottom: 32px; /* Afasta a introdução dos cartões logo abaixo */
+}
+
+.introducao h2 { /* Estiliza o título <h2> da introdução */
+  color: var(--verde-principal); /* Pinta o título com o verde principal */
+  margin-bottom: 12px; /* Espaço entre o título e o parágrafo */
+}
+
+.grade-pilares { /* Estiliza o contêiner dos 3 cartões */
+  display: grid; /* Ativa o CSS Grid para organizar itens em colunas */
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); /* Cria colunas flexíveis de no mínimo 260px; quebra linha sozinho no celular */
+  gap: 20px; /* Cria um vão de 20px entre os cartões */
+  margin-bottom: 32px; /* Afasta a grade da seção seguinte */
+}
+
+.card { /* Estiliza cada cartão individual */
+  margin-bottom: 200px;
+  background-color: #ffffff; /* Fundo branco para destacar o cartão */
+  border: 1px solid #dce5de; /* Borda fina e discreta */
+  border-radius: 12px; /* Arredonda os cantos do cartão */
+  padding: 24px; /* Espaço interno para o texto não encostar na borda */
+}
+
+.card h3 { /* Estiliza o título de cada cartão */
+  color: var(--verde-principal); /* Título verde */
+  margin-bottom: 10px; /* Espaço abaixo do título */
+}
+
+.card ul { /* Estiliza a lista dentro do cartão */
+  margin-top: 12px; /* Afasta a lista do parágrafo acima */
+  padding-left: 20px; /* Dá recuo à esquerda para as bolinhas da lista aparecerem */
+}
+
+.dica-agua { /* Estiliza a caixa de destaque da água */
+  background-color: var(--verde-claro); /* Fundo verde bem clarinho */
+  border-radius: 12px; /* Cantos arredondados */
+  padding: 24px; /* Espaço interno */
+  text-align: center; /* Centraliza o texto e o botão */
+}
+
+.botao { /* Transforma o link <a> em algo com aparência de botão */
+  display: inline-block; /* Permite aplicar padding e margin corretamente em um link */
+  margin-top: 16px; /* Afasta o botão do texto acima */
+  background-color: var(--verde-principal); /* Fundo verde */
+  color: #ffffff; /* Texto branco */
+  text-decoration: none; /* Remove o sublinhado padrão dos links */
+  padding: 10px 20px; /* Tamanho interno do botão */
+  border-radius: 8px; /* Cantos levemente arredondados */
+  font-weight: bold; /* Deixa o texto em negrito */
+}
+
+.botao:hover { /* Estado ativado quando o usuário passa o mouse sobre o botão */
+  background-color: #1b5e20; /* Escurece o verde para dar resposta visual */
+}
+
+.rodape { /* Estiliza o rodapé da página */
+  text-align: center; /* Centraliza o texto */
+  padding: 20px; /* Espaçamento interno */
+  font-size: 0.9rem; /* Fonte ligeiramente menor */
+  color: #6b7280; /* Cinza suave */
+}
