@@ -1,0 +1,537 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #2d3436;
+  background-color: #ffffff;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* CABEÇALHO COM DETALHE COLORIDO */
+.header {
+  background-color: #ffffff;
+  border-bottom: 3px solid #1ea85d;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 12px rgba(30, 168, 93, 0.08);
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 76px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #1e2d24;
+  font-size: 14px;
+  line-height: 1.2;
+}
+
+.logo-icon {
+  font-size: 24px;
+}
+
+.nav {
+  display: flex;
+  gap: 28px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #4a5550;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav a:hover {
+  color: #1ea85d;
+}
+
+/* BOTÕES */
+.btn-orange {
+  background-color: #f96b3b;
+  color: #ffffff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.btn-orange:hover {
+  background-color: #e25829;
+  transform: translateY(-1px);
+}
+
+.btn-green {
+  display: inline-block;
+  background-color: #1ea85d;
+  color: #ffffff;
+  border: none;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.btn-green:hover {
+  background-color: #178a4b;
+  transform: translateY(-1px);
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.btn-link {
+  color: #f96b3b;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.btn-link:hover {
+  text-decoration: underline;
+}
+
+/* SEÇÃO HERO COM GRADIENTE MAIS VIBRANTE */
+.hero {
+  background: linear-gradient(135deg, #fff1d6 0%, #ffe0c4 50%, #dff5e8 100%);
+  padding: 72px 0;
+  overflow: hidden;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 56px;
+}
+
+.hero-text h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 46px;
+  line-height: 1.15;
+  color: #1c2e22;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #2f3e34;
+  font-weight: 500;
+  margin-bottom: 14px;
+}
+
+.badge-yellow {
+  display: inline-block;
+  background-color: #ffbe0b;
+  color: #2c2000;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 999px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 10px rgba(255, 190, 11, 0.3);
+}
+
+.description {
+  font-size: 15px;
+  color: #4a5550;
+  margin-bottom: 22px;
+  max-width: 500px;
+}
+
+.highlights {
+  list-style: none;
+  margin-bottom: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+  color: #2f3e34;
+  font-weight: 500;
+}
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+/* IMAGEM HERO COM FORMAS DECORATIVAS */
+.hero-image-wrapper {
+  position: relative;
+  padding: 16px;
+}
+
+.shape-green {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 65%;
+  height: 55%;
+  background-color: #26a68a;
+  border-radius: 20px;
+  transform: rotate(-3deg);
+  z-index: 1;
+}
+
+.shape-orange {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60%;
+  height: 50%;
+  background-color: #f96b3b;
+  border-radius: 20px;
+  transform: rotate(-2deg);
+  z-index: 1;
+}
+
+.hero-img {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* FILOSOFIA / CARTÕES EXPANSÍVEIS (CANTO ESQUERDO + MAIS COR) */
+.philosophy {
+  display: flex;
+  justify-content: center; /* Centraliza na horizontal */
+  align-items: center;     /* Centraliza na vertical */
+  padding: 60px 0 48px;
+  background: linear-gradient(180deg, #f4fbf7 0%, #ffffff 100%);
+}
+
+.philosophy .container {
+  max-width: 100%;
+  margin: 0;
+  padding: 0 24px;
+}
+
+.philosophy .section-title,
+.philosophy .section-subtitle {
+  text-align: left;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  color: #1c2e22;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #636e72;
+  font-size: 15px;
+  margin-bottom: 40px;
+}
+
+.cards-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 360px;
+  margin: 0;
+}
+
+.card {
+  border-radius: 14px;
+  padding: 18px 20px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: 2px solid transparent;
+}
+
+.card:hover {
+  transform: translateX(4px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.1);
+}
+
+.card-green {
+  background: linear-gradient(135deg, #c6f0d8 0%, #a2e4be 100%);
+  border-color: #1ea85d;
+}
+
+.card-yellow {
+  background: linear-gradient(135deg, #ffecb3 0%, #ffd97d 100%);
+  border-color: #f4a20b;
+}
+
+.card-pink {
+  background: linear-gradient(135deg, #ffd6d6 0%, #ffb8b8 100%);
+  border-color: #f96b3b;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.card-icon {
+  font-size: 28px;
+  background-color: rgba(255, 255, 255, 0.7);
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+}
+
+.card-title-group h3 {
+  font-size: 16px;
+  color: #14281d;
+  margin-bottom: 2px;
+}
+
+.card-toggle-text {
+  font-size: 12px;
+  font-weight: 700;
+  color: #2d4236;
+}
+
+.card-body {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease, margin-top 0.35s ease;
+}
+
+.card-body p {
+  font-size: 14px;
+  color: #1f2e26;
+  line-height: 1.6;
+  padding-top: 12px;
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.card.open .card-body {
+  max-height: 260px;
+  margin-top: 14px;
+}
+
+/* PERGUNTAS FREQUENTES (FAQ) COMPACTO E COLORIDO */
+.faq-section {
+  padding: 40px 0 60px;
+  background: linear-gradient(135deg, #fff5eb 0%, #eefaf3 100%);
+}
+
+.faq-container {
+  max-width: 600px;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.faq-item {
+  background-color: #ffffff;
+  border: 1.5px solid #d2eadc;
+  border-left: 5px solid #1ea85d;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.faq-item.open {
+  border-left-color: #f96b3b;
+  border-color: #ffd1bd;
+  box-shadow: 0 6px 16px rgba(249, 107, 59, 0.12);
+}
+
+.faq-question {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1c2e22;
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+}
+
+.faq-icon {
+  font-size: 18px;
+  color: #f96b3b;
+  font-weight: 700;
+  transition: transform 0.25s;
+}
+
+.faq-item.open .faq-icon {
+  transform: rotate(45deg);
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+
+.faq-answer p {
+  padding: 0 16px 12px;
+  font-size: 13px;
+  color: #4a5550;
+  line-height: 1.5;
+}
+
+.faq-item.open .faq-answer {
+  max-height: 180px;
+}
+
+/* RODAPÉ COLORIDO */
+.footer {
+  background-color: #1c2e22;
+  color: #d8e8de;
+  padding: 24px 0;
+  border-top: none;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #d8e8de;
+}
+
+/* MODAL */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  padding: 16px;
+}
+
+.modal-overlay.active {
+  display: flex;
+}
+
+.modal {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 32px;
+  width: 100%;
+  max-width: 420px;
+  position: relative;
+}
+
+.modal-close {
+  position: absolute;
+  top: 14px;
+  right: 18px;
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #636e72;
+}
+
+.modal h2 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 6px;
+  color: #1c2e22;
+}
+
+.modal > p {
+  font-size: 14px;
+  color: #636e72;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 14px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #2f3e34;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d5d9d6;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.form-sucesso {
+  display: none;
+  margin-top: 14px;
+  font-size: 13px;
+  color: #178a4b;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+  .nav {
+    display: none;
+  }
+
+  .hero-grid,
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-text h1 {
+    font-size: 36px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+}
