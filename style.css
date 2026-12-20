@@ -534,4 +534,76 @@ body {
     gap: 8px;
     text-align: center;
   }
+ /* RESPONSIVO (CELULAR / TELAS ATÉ 900PX) */
+@media (max-width: 900px) {
+  .nav {
+    display: none;
+  }
+
+  .hero {
+    position: relative;
+    padding: 48px 0;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  /* Texto na frente da imagem */
+  .hero-text {
+    position: relative;
+    z-index: 3;
+  }
+
+  .hero-text h1 {
+    font-size: 34px;
+  }
+
+  /* Imagem vira fundo atrás do texto */
+  .hero-image-wrapper {
+    position: absolute;
+    inset: 0;
+    padding: 0;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  .shape-green,
+  .shape-orange {
+    opacity: 1;
+  }
+
+  .hero-img {
+    width: 100%;
+    height: 100%;
+    border-radius: 0;
+    box-shadow: none;
+    opacity: 0.22;
+  }
+
+  /* Véu claro para manter o texto legível */
+  .hero-image-wrapper::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    background: linear-gradient(
+      180deg,
+      rgba(255, 250, 240, 0.88) 0%,
+      rgba(254, 244, 228, 0.92) 60%,
+      rgba(223, 245, 232, 0.94) 100%
+    );
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+    max-width: 100%;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
 }
