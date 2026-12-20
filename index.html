@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nutri Nayenea</title>
+
+  <!-- Fontes do Google (Playfair Display + Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Conectando o CSS e o JavaScript -->
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- CABEÇALHO -->
+  <header class="header">
+    <div class="container header-content">
+      <a href="#inicio" class="logo">
+        <span class="logo-icon">🌿</span>
+        <span class="logo-text">Nutri<br><strong>Nayenea Gonçalves</strong></span>
+      </a>
+
+      <nav class="nav">
+        <a href="#inicio">Início</a>
+        <a href="#filosofia">Sobre Mim</a>
+        <a href="#faq">Como Funciona</a>
+        <a href="#faq">Dúvidas</a>
+      </nav>
+
+        <a 
+            href="https://wa.me/5519986074906?text=Ol%C3%A1%2C%20Nayenea!%20Gostaria%20de%20agendar%20uma%20consulta." 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="btn-orange"
+        >
+            Agendar Consulta
+        </a>
+    </div>
+  </header>
+
+  <!-- SEÇÃO PRINCIPAL (HERO) -->
+  <section id="inicio" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1>Prazer, sou Nayenea Gonçalves<br>Conheça a Nutricionista</h1>
+        <p class="subtitle">Nutricionista Clínica e Comportamental (CRN-3 12345)</p>
+        <span class="badge-yellow">Sua saúde em equilíbrio, sem restrições</span>
+
+        <p class="description">
+Acredito em uma nutrição que vai além da alimentação: que considera a individualidade, a rotina e as necessidades de cada pessoa.
+
+Meu trabalho é pautado na ciência, no acolhimento e na construção de hábitos alimentares que promovam saúde e qualidade de vida, respeitando a realidade de cada paciente.        </p>
+
+        <ul class="highlights">
+          <li>📅 10+ anos de experiência</li>
+          <li>👥 Atendimento Presencial &amp; Online</li>
+          <li>💚 Mais de 2.000 vidas transformadas</li>
+        </ul>
+
+        <div class="hero-buttons">
+          <a href="#filosofia" class="btn-green">Conhecer Minha História</a>
+          <a href="#faq" class="btn-link">Ver Perguntas Frequentes</a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper">
+        <div class="shape-green"></div>
+        <div class="shape-orange"></div>
+        <img 
+          src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=80" 
+          alt="Mesa com alimentos saudáveis, abacate, frutas, legumes e plano alimentar" 
+          class="hero-img"
+        >
+      </div>
+    </div>
+  </section>
+
+  <!-- FILOSOFIA DE ATENDIMENTO (CARTÕES COM EXPLICAÇÃO GUARDADA DENTRO) -->
+  <section id="filosofia" class="philosophy">
+    <div class="container">
+      <h2 class="section-title">Minha Filosofia de Atendimento</h2>
+      <p class="section-subtitle">Clique em cada cartão para abrir a explicação completa.</p>
+
+      <div class="cards-grid">
+        <!-- Cartão 1 -->
+        <div class="card card-green" data-card>
+          <div class="card-header">
+            <div class="card-icon">🍎</div>
+            <div class="card-title-group">
+              <h3>Nutrição Sem Terrorismo</h3>
+              <span class="card-toggle-text">Ver explicação +</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <p>
+              Comida não é inimiga. Aqui você aprende a fazer escolhas conscientes sem listas de alimentos proibidos, sem culpa e respeitando a sua rotina social e cultural. O foco é construir autonomia para comer bem em qualquer lugar.
+            </p>
+          </div>
+        </div>
+
+        <!-- Cartão 2 -->
+        <div class="card card-yellow" data-card>
+          <div class="card-header">
+            <div class="card-icon">📋</div>
+            <div class="card-title-group">
+              <h3>Planos Individualizados</h3>
+              <span class="card-toggle-text">Ver explicação +</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <p>
+              Cada corpo, orçamento e rotina é único. Seu plano alimentar é montado junto com você durante a consulta, considerando seus horários, preferências, exames laboratoriais e objetivos específicos — seja emagrecimento, saúde intestinal ou hipertrofia.
+            </p>
+          </div>
+        </div>
+
+        <!-- Cartão 3 -->
+        <div class="card card-pink" data-card>
+          <div class="card-header">
+            <div class="card-icon">💗</div>
+            <div class="card-title-group">
+              <h3>Acolhimento e Escuta Atenta</h3>
+              <span class="card-toggle-text">Ver explicação +</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <p>
+              As consultas têm duração média de 1 hora, em um ambiente livre de julgamentos. Olhamos para o seu sono, estresse, relação emocional com a comida e histórico de saúde para que o tratamento funcione na vida real.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PERGUNTAS FREQUENTES (FAQ) -->
+  <section id="faq" class="faq-section">
+    <div class="container faq-container">
+      <h2 class="section-title">Perguntas Frequentes</h2>
+      <p class="section-subtitle">Tire suas principais dúvidas sobre como funciona o atendimento.</p>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Como funciona o acompanhamento nutricional?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>O acompanhamento começa com uma avaliação ndividualizada, na qual são considerados seus hábitos alimentares, rotina, preferências, necessidades e objetivos. A partir disso, é elaborado um planejamento alimentar personalizado. Ao longo do acompanhamento, são avaliados os resultados,
+                as dificuldades e a necessidade de ajustes, respeitando sua evolução e individualidade.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Existe diferença entre a consulta online e a presencial?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Não! Ambas seguem a mesma proposta de atendimento individualizado. A diferença é que, na modalidade presencial, é possível realizar avaliações físicas, como bioimpedância e adipometria, que não são realizadas durante a consulta online.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Vou receber um plano alimentar após a consulta?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sim! Após a consulta, você receberá seu planejamento alimentar personalizado, que poderá ser acessado pelo aplicativo Nutrium ou encaminhado por WhatsApp ou e-mail, conforme sua preferência.</p>
+          </div>
+        </div>
+
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>Marina Costa • Nutricionista • CRN-3 12345</p>
+      <p>&copy; 2026 Marina Costa. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+</body>
+</html>
